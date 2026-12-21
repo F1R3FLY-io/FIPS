@@ -8,4 +8,4 @@ When a review identifies a potential amendment, link the existing specification 
 A merged submission in the review directory still needs a disposition.
 
 The [language integration review](docs/language-integration.md) maps implementation evidence to proposals.
-See [review tasks](docs/ToDos.md) and the [roadmap](docs/roadmap.md).
+Use the [review tasks](docs/ToDos.md) to track proposal decisions.

@@ -7,23 +7,19 @@ mr_status:
   target_branch: dev
 ---
 
-# Tasks and Epics
+# Specification review tasks
 
 Use the [review matrix](language-integration.md) to record open decisions. A task can close with a documented deferral.
 
-Track [user stories](UserStories.md), [user flows](User-Flows.md), [deferred work](Backlog.md) and [completed work](CompletedTasks.md) separately.
+Record decisions in the proposal review. Link each task to the review and the applicable specification revision.
 
-## Active Epics
-
-### EPIC-001 — Language specification review
+## EPIC-001 — Language specification review
 
 ```yaml
 epic_id: EPIC-001
 title: "Language specification review"
 status: pending
 priority: p2
-user_story: US-001
-user_flow: FLOW-001
 created_at: "2026-12-21"
 claimed_by: null
 claimed_at: null
@@ -48,8 +44,4 @@ tasks:
       - "The activation decision has a separate status and authority."
 ```
 
-## Task states
-
-Use `pending` for unclaimed work. Set `in_progress` when an owner records a claim and time.
-For `blocked` work, identify the dependency. Record review evidence before marking a task `complete`.
-Move a completed epic to the completion record with its review link and accepted revision.
+Keep protocol activation separate from the proposal review.
