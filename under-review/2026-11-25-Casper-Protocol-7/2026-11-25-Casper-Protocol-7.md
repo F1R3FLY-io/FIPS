@@ -146,6 +146,17 @@ The decisions add these conditions to the activation. This FIP is the approval t
 | D-08 | FIP approval, a fresh genesis, differential tests, a compatibility analysis, and accounting-conservation evidence | Open |
 | D-10 | The protocol 7 FIP fixes the exact envelope commitment of the deploy lookup identity. `CLAIM-FINALITY-002` stays pending until its differential and soak gates pass | Open |
 
+### Proposed evidence for D-08
+
+The following evidence would help reviewers answer the first open question.
+
+- Compare the supported protocol paths with the same applicable inputs. Record the expected differences and the observed outcomes.
+- Identify each candidate revision, image digest, feature set and test genesis. Record peer compatibility and the legacy control.
+- Reconcile starting balances, charges, refunds and final balances for each payer. Explain any exemption.
+
+The [review plan](../../docs/language-integration.md#protocol-7) tracks this submission.
+The proposal remains under review. Test-shard results alone cannot authorize production activation.
+
 ## Open questions
 
 1. Which differential tests, compatibility analysis, and accounting-conservation evidence satisfy D-08?
